@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Permits optional local-network HTTP connections to a user-hosted FastAPI/Ollama server -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

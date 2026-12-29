@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrankCall AI</string>
+    <string name="ai_simulation_disclosure">AI Simulated Call • Fictional Entertainment Only</string>
+    <string name="default_backend_url">http://10.0.2.2:8000</string>
+</resources>

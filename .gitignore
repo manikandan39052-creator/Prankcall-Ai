@@ -1,0 +1,23 @@
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python & secrets
+backend/.env
+backend/*.db
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.venv/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
